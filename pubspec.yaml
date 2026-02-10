@@ -63,6 +63,8 @@ flutter:
 flutter_launcher_icons:
   android: true
   ios: true
+  web:
+    generate: true
   image_path: "assets/lottie_player_icon.png"
   # Optional: for Android adaptive icons
   adaptive_icon_background: "#ffffff" 
